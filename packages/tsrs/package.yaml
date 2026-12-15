@@ -15,8 +15,6 @@ categories:
 source:
   id: pkg:npm/tsrs@7.1.0-rc.4
   supported_platforms:
-    - darwin_arm64
-    - darwin_x64
     - linux_arm64_gnu
     - linux_arm64_musl
     - linux_x64_gnu
