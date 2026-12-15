@@ -1,0 +1,32 @@
+---
+name: tsrs
+description: A Rust port of the TypeScript 7 compiler (tsc), language server, and JavaScript API.
+homepage: https://github.com/oxc-project/tsrs
+licenses:
+  - Apache-2.0
+languages:
+  - TypeScript
+  - JavaScript
+categories:
+  - LSP
+  - Compiler
+  - Linter
+
+source:
+  id: pkg:npm/tsrs@7.1.0-rc.4
+  supported_platforms:
+    - darwin_arm64
+    - darwin_x64
+    - linux_arm64_gnu
+    - linux_arm64_musl
+    - linux_x64_gnu
+    - linux_x64_musl
+    - win_arm64
+    - win_x64
+
+bin:
+  tsrs: npm:tsrs
+  tsrs-lint: npm:tsrs-lint
+
+neovim:
+  lspconfig: tsrs
