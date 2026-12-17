@@ -13,7 +13,7 @@ categories:
   - Linter
 
 source:
-  id: pkg:npm/tsrs@7.1.0-rc.4
+  id: pkg:npm/tsrs@7.1.0-rc.5
   supported_platforms:
     - linux_arm64_gnu
     - linux_arm64_musl
